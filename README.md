@@ -50,36 +50,13 @@
 - 按章节顺序阅读 `第1章~第33章/` 下的 Markdown 文件
 - 或用 VS Code / Typora / GitHub 打开（Mermaid 图自动渲染）
 
-### 2. 生成完整版（合并所有章节）
+### 2. 完整版（PDF）
 
-```powershell
-powershell -ExecutionPolicy Bypass -File 整合文档.ps1
-# 生成：深入理解嵌入式开发-橙皮书.complete.md
-```
-
-### 3. 生成 PDF（含 Mermaid 图渲染）
-
-前置依赖：
-- [pandoc](https://pandoc.org/)（`winget install --id JohnMacFarlane.Pandoc`）
-- 系统自带 Edge 或 Chrome
-- （可选，推荐）先运行 `下载mermaid.ps1` 下载本地 mermaid.min.js，离线可渲染
-
-```powershell
-powershell -ExecutionPolicy Bypass -File 生成PDF.ps1
-# 生成：深入理解嵌入式开发-橙皮书.complete.pdf
-```
-
-### 4. 生成封面
-
-```powershell
-powershell -ExecutionPolicy Bypass -File make-cover.ps1
-# 生成：cover.pdf
-```
+- 深入理解嵌入式开发-橙皮书
 
 ## 使用说明
 
 - Markdown 渲染：推荐 VS Code（安装 Markdown Preview Mermaid 插件）、Typora 或 GitHub
-- 封面可编辑：直接修改 `cover.html`，浏览器打开预览，重新运行 `make-cover.ps1` 生成 PDF
 - 各脚本均为纯 ASCII 内容，Windows PowerShell 5.x 下可直接运行
 
 ## License
