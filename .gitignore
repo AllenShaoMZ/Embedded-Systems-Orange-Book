@@ -1,0 +1,24 @@
+# 项目总览与生成记录（本地保留，不上传仓库）
+00_项目总览/
+01_生成记录/
+
+# 生成产物（可重新生成）
+*.complete.md
+*.complete.html
+*.complete.pdf
+cover.pdf
+_pdf_header.html
+
+# 下载的第三方库
+mermaid.min.js
+
+# 系统文件
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*.tmp
